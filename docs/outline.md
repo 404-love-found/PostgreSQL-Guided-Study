@@ -49,10 +49,10 @@
 
 > Study the branches from top to bottom. Each key shows its statements first, then a code example, then a diagram of the resulting table. Key points repeats the main facts as plain statements.
 >
-> Source slides · 15 Dec 2026  
-> 15.42.25   Three Kinds of Keys  
-> 15.46.23   Primary Key Rules  
-> 15.49.12   Foreign Keys
+> Source slides  
+> Three Kinds of Keys  
+> Primary Key Rules  
+> Foreign Keys
 >
 > Read each branch in order. Purpose explains the role, Rule states the requirement, and Design gives a practical choice. The four code blocks run from top to bottom in an empty database. Two INSERT statements are rejected on purpose. The worked example follows on sheet 04.
 
@@ -157,10 +157,10 @@
 
 > Study the branches from top to bottom. Each idea shows its statements first, then a code example, then a diagram of the tables. Key points repeats the main facts as plain statements.
 >
-> Source slides · 15 Dec 2026  
-> 15.50.37   Database Normalization (3NF)  
-> 15.52.22   Integer Reference Pattern  
-> 16.26.17   The JOIN Operation
+> Source slides  
+> Database Normalization (3NF)  
+> Integer Reference Pattern  
+> The JOIN Operation
 >
 > Follow the design sequence from dependencies to storage, then to retrieval. The code continues from sheet 01, where artist, album and genre were created. Sheet 04 applies the same sequence to a query.
 
@@ -257,9 +257,9 @@
 
 > Study the branches from top to bottom. Each action shows its statements first, then a code example, then a before and after diagram. Key points repeats the main facts as plain statements.
 >
-> Source slides · 15 Dec 2026  
-> 16.33.04   ON DELETE CASCADE  
-> 16.33.32   ON DELETE Choices
+> Source slides  
+> ON DELETE CASCADE  
+> ON DELETE Choices
 >
 > ON DELETE belongs to a foreign key. It determines what happens to referencing rows when a referenced row is deleted. Deleting a child does not delete its parent through that foreign key.
 >
@@ -394,8 +394,7 @@
 
 > This example finds the artist who recorded each album. Read steps 1–4 in order. The code under steps 1–3 runs in an empty database. The step 3 note contains the same example as one script on temporary tables. Each diagram sits under the step it belongs to.
 >
-> Source slides · Integer Reference Pattern and The JOIN Operation  
-> 15.52.22 and 16.26.17 · 15 Dec 2026
+> Source slides · Integer Reference Pattern and The JOIN Operation
 
 - 1   Model the tables
   > PK means primary key. FK means foreign key. An album title supports lookup but may repeat. Store the artist name once in artist. A name change then affects only one artist row. Storing the name in album would introduce the dependency album.id → artist_id → artist name.
@@ -494,7 +493,6 @@
 > This example shows which tracks survive when Metal is deleted. Read steps 1–4 in order. The code under steps 1–2 runs in an empty database. The step 2 note contains both SQL trials as one script on temporary tables. Each diagram sits under the step it belongs to.
 >
 > Source slides · ON DELETE CASCADE and ON DELETE Choices  
-> 16.33.04 and 16.33.32 · 15 Dec 2026  
 > The slides use two column labels for genre names. This lab uses genre.name throughout.
 
 - 1   Inspect the rows
